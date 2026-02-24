@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Kingsteam Mining Finance Ltd</title>
+    <meta name="description"
+        content="Contact Kingsteam Mining Finance Ltd for strategic enquiries and institutional discussions." />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <style>
+        /* =========================================================================
+   KINGSTEAM MINING FINANCE LTD - INSTITUTIONAL STYLESHEET
+   ========================================================================= */
+
+        :root {
+            /* Color Palette */
+            --color-primary: #0f1a2b;
+            /* Deep Navy */
+            --color-accent: #c6a75e;
+            /* Muted Gold */
+            --color-bg-light: #f8f9fa;
+            /* Very Light Grey */
+            --color-white: #ffffff;
+            --color-text-dark: #1a202c;
+            --color-text-muted: #5a6a7d;
+
+            /* Typography */
+            --font-heading: "Cormorant Garamond", serif;
+            --font-body: "Inter", sans-serif;
+
+            /* Layout */
+            --max-width: 1280px;
+            --spacing-section: 120px;
+            --spacing-sm: 80px;
+        }
+
+        /* =========================================================================
+   RESET & BASE
+   ========================================================================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--color-text-dark);
+            background-color: var(--color-white);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--font-heading);
+            font-weight: 500;
+            line-height: 1.2;
+            letter-spacing: 0.05em;
+            /* Strong letter spacing */
+            color: var(--color-primary);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        /* =========================================================================
+   LAYOUT CLASSES
+   ========================================================================= */
+        .container {
+            width: 90%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .section {
+            padding: var(--spacing-section) 0;
+        }
+
+        .bg-light {
+            background-color: var(--color-bg-light);
+        }
+
+        .bg-dark {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-white {
+            color: var(--color-white);
+        }
+
+        .mt-4 {
+            margin-top: 2rem;
+        }
+
+        .pr-lg {
+            padding-right: 4rem;
+        }
+
+        /* Grid Systems */
+        .split-layout {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            gap: 4rem;
+        }
+
+        .split-layout.align-center {
+            align-items: center;
+        }
+
+        .split-left,
+        .split-right {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .grid-4,
+        .grid-3 {
+            display: grid;
+            gap: 3rem;
+        }
+
+        .grid-4 {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+
+        /* Title Accents */
+        .title-accent-line {
+            width: 60px;
+            height: 2px;
+            background-color: var(--color-primary);
+            margin: 2rem 0;
+        }
+
+        .title-accent-line.center {
+            margin: 2rem auto;
+        }
+
+        .title-accent-line.gold {
+            background-color: var(--color-accent);
+        }
+
+        /* Base Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            border-radius: 0;
+            /* Square edges for institutional look */
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent);
+            border-color: var(--color-accent);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .btn-outline-nav {
+            padding: 10px 24px;
+            font-size: 0.75rem;
+            border: 1px solid var(--color-accent);
+            color: var(--color-accent);
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline-nav:hover {
+            background-color: var(--color-accent);
+            color: var(--color-primary);
+        }
+
+        /* =========================================================================
+   NAVIGATION
+   ========================================================================= */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1.5rem 0;
+            background-color: transparent;
+            z-index: 100;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(15, 26, 43, 0.1);
+        }
+
+        .navbar.scrolled {
+            background-color: var(--color-white);
+            padding: 1rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: 0.15em;
+            color: var(--color-primary);
+        }
+
+        .logo span {
+            font-family: var(--font-body);
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            color: var(--color-accent);
+        }
+
+        .logo-footer {
+            color: var(--color-white);
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            color: var(--color-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-primary);
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-accent);
+        }
+
+        /* =========================================================================
+   SECTIONS
+   ========================================================================= */
+
+        /* Inner Pages Adjustments */
+        .inner-nav {
+            background-color: var(--color-white);
+            padding: 1rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .page-hero {
+            position: relative;
+            padding: 180px 0 100px;
+            background-color: var(--color-primary);
+            margin-top: 0;
+            overflow: hidden;
+        }
+
+        .page-hero-lines {
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        .page-hero-content {
+            text-align: left;
+            max-width: 800px;
+            margin: 0;
+        }
+
+        .page-hero .hero-headline {
+            font-size: 3.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .body-text-block p {
+            color: var(--color-text-muted);
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .body-text-block p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 1. Hero Section */
+        .hero {
+            position: relative;
+            padding: 220px 0 160px;
+            background-color: var(--color-white);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid var(--color-bg-light);
+        }
+
+        /* Faint Abstract Line Graphic */
+        .hero-bg-lines {
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 60%;
+            background-image:
+                linear-gradient(to right, rgba(15, 26, 43, 0.02) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(15, 26, 43, 0.02) 1px, transparent 1px);
+            background-size: 80px 80px;
+            z-index: 0;
+            opacity: 0.7;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero-headline {
+            font-size: 4.5rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-subheading {
+            font-size: 1.3rem;
+            color: var(--color-text-muted);
+            font-weight: 400;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            line-height: 1.8;
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        /* 2. About Section */
+        .about .section-title {
+            font-size: 2.8rem;
+        }
+
+        .lead-text {
+            font-size: 1.35rem;
+            color: var(--color-text-dark);
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        /* 3. Services Section */
+        .service-card {
+            background-color: var(--color-white);
+            padding: 3.5rem 2.5rem;
+            border-top: 3px solid var(--color-primary);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--color-accent);
+        }
+
+        .icon-wrap {
+            color: var(--color-accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            min-height: 3.1rem;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+        }
+
+        /* 4. Approach Section */
+        .approach-grid {
+            margin-top: 4rem;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 4rem;
+        }
+
+        .approach-pillar {
+            position: relative;
+            padding-right: 2rem;
+        }
+
+        .pillar-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--color-accent);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .pillar-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .pillar-text {
+            font-size: 1.05rem;
+            color: var(--color-text-muted);
+        }
+
+        /* 5. Strategic Section */
+        .strategic {
+            background-color: var(--color-white);
+            padding: 100px 0;
+            border-top: 1px solid var(--color-bg-light);
+        }
+
+        .strategic .section-title {
+            font-size: 2.4rem;
+        }
+
+        .strategic-text {
+            font-size: 1.2rem;
+            color: var(--color-text-muted);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* 6. Governance Section */
+        .governance .section-title {
+            font-size: 3rem;
+        }
+
+        .governance-intro {
+            font-size: 1.2rem;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .governance-list {
+            list-style: none;
+            border-left: 1px solid rgba(255, 255, 255, 0.2);
+            padding-left: 3rem;
+        }
+
+        .governance-list li {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            font-size: 1.2rem;
+            margin-bottom: 1.8rem;
+            font-family: var(--font-heading);
+            letter-spacing: 0.05em;
+        }
+
+        .governance-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .gov-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+        }
+
+        /* 7. Footer */
+        .site-footer {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 80px 0 30px;
+            border-top: 4px solid var(--color-accent);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-contact {
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+        }
+
+        .footer-contact a {
+            color: var(--color-accent);
+        }
+
+        .footer-contact a:hover {
+            color: var(--color-white);
+            text-decoration: underline;
+        }
+
+        .disclaimer-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            color: var(--color-accent);
+            margin-bottom: 1rem;
+        }
+
+        .disclaimer p {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.8;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.4);
+            text-align: center;
+        }
+
+        /* =========================================================================
+   RESPONSIVE DESIGN (MOBILE-FIRST PRINCIPLES APPLIED VIA OVERRIDES)
+   ========================================================================= */
+
+        img,
+        picture,
+        video,
+        canvas,
+        svg {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Core Media Queries for Typography & Layout */
+        @media (max-width: 1200px) {
+            .hero-headline {
+                font-size: 4rem;
+            }
+
+            .about .section-title {
+                font-size: 2.6rem;
+            }
+
+            .pr-lg {
+                padding-right: 2rem;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .hero-headline {
+                font-size: 3.5rem;
+            }
+
+            h1 {
+                font-size: 3.5rem;
+            }
+
+            h2 {
+                font-size: 2.5rem;
+            }
+
+            .split-layout {
+                gap: 3rem;
+            }
+
+            .grid-4,
+            .grid-3 {
+                gap: 2rem;
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 3rem;
+            }
+
+            .struct-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .institutional-content h2 {
+                font-size: 2.2rem;
+            }
+
+            /* Navbar tablet */
+            .nav-links {
+                gap: 1.5rem;
+            }
+
+            .nav-links a {
+                font-size: 0.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* Typography Mobile */
+            body {
+                font-size: 15px;
+                line-height: 1.6;
+            }
+
+            .hero-headline {
+                font-size: 2.8rem;
+            }
+
+            h1 {
+                font-size: 2.8rem;
+            }
+
+            h2 {
+                font-size: 2.2rem;
+            }
+
+            h3 {
+                font-size: 1.5rem;
+            }
+
+            .hero-subheading {
+                font-size: 1.15rem;
+                line-height: 1.6;
+                padding: 0 1rem;
+            }
+
+            .lead-text {
+                font-size: 1.15rem;
+            }
+
+            .body-text-block p {
+                font-size: 1rem;
+            }
+
+            .pillar-number {
+                font-size: 2rem;
+            }
+
+            .pillar-title {
+                font-size: 1.3rem;
+            }
+
+            .strategic-text,
+            .governance-intro,
+            .institutional-content p {
+                font-size: 1.05rem;
+            }
+
+            /* Layout Mobile */
+            .section {
+                padding: 80px 0;
+            }
+
+            .page-hero {
+                padding: 150px 0 80px;
+            }
+
+            .split-layout {
+                gap: 2.5rem;
+                flex-direction: column;
+            }
+
+            .split-left,
+            .split-right {
+                width: 100%;
+                min-width: 100%;
+            }
+
+            .grid-4,
+            .grid-3 {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .struct-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+                text-align: center;
+            }
+
+            .pr-lg {
+                padding-right: 0;
+            }
+
+            .hero {
+                padding: 140px 0 80px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 0 1rem;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .governance-list {
+                padding-left: 0;
+                border-left: none;
+            }
+
+            .governance-list li {
+                flex-direction: column;
+                text-align: center;
+                gap: 0.5rem;
+            }
+
+            /* Visual Adjustments */
+            .hero-bg-lines {
+                width: 100%;
+                opacity: 0.3;
+                background-size: 40px 40px;
+            }
+
+            .institutional-band {
+                padding: 60px 0;
+            }
+
+            /* Mobile Navigation (Hamburger) */
+            .navbar {
+                padding: 1rem 0;
+                background-color: var(--color-white);
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            }
+
+            .hamburger {
+                display: block;
+                z-index: 1000;
+            }
+
+            .nav-links {
+                display: none;
+                /* Handled by JS inline below */
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--color-white);
+                flex-direction: column;
+                padding: 2rem 0;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                text-align: center;
+                gap: 2rem;
+                border-top: 1px solid rgba(15, 26, 43, 0.05);
+            }
+
+            .nav-links.active {
+                display: flex;
+                animation: slideDown 0.3s ease forwards;
+            }
+
+            /* Contact Form Page Specific Mobile Overrides */
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .contact-info-block {
+                padding: 2rem;
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Page-Specific Styles for Contact */
+        .contact-hero {
+            padding: 180px 0 80px;
+            background-color: var(--color-white);
+            border-bottom: 1px solid var(--color-bg-light);
+            text-align: center;
+        }
+
+        .contact-hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-hero h1 {
+            font-size: 3.8rem;
+            margin-bottom: 1rem;
+            color: var(--color-primary);
+        }
+
+        .contact-hero p {
+            font-size: 1.25rem;
+            color: var(--color-text-muted);
+            line-height: 1.8;
+        }
+
+        .contact-section {
+            padding: 100px 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 5rem;
+            align-items: flex-start;
+        }
+
+        /* Left Column: Info */
+        .contact-info-block {
+            background-color: var(--color-bg-light);
+            padding: 3rem;
+            border-top: 3px solid var(--color-primary);
+        }
+
+        .info-group {
+            margin-bottom: 2.5rem;
+        }
+
+        .info-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-label {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--color-primary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-text {
+            font-size: 1.05rem;
+            color: var(--color-text-muted);
+            line-height: 1.6;
+        }
+
+        .info-link {
+            color: var(--color-accent);
+            transition: color 0.3s ease;
+        }
+
+        .info-link:hover {
+            color: var(--color-primary);
+            text-decoration: underline;
+        }
+
+        /* Right Column: Form */
+        .contact-form-block {
+            padding: 1rem 0;
+        }
+
+        .contact-form-title {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-form {
+            margin-top: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-primary);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 14px 18px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            color: var(--color-text-dark);
+            background-color: var(--color-bg-light);
+            border: 1px solid transparent;
+            border-radius: 0;
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            background-color: var(--color-white);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .form-submit-wrap {
+            margin-top: 2.5rem;
+        }
+
+        .expectation-text {
+            margin-top: 1.5rem;
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            font-style: italic;
+        }
+
+        /* Professional Notice Section */
+        .professional-notice {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .notice-text {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled inner-nav">
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Kingsteam Mining Finance Ltd" style="max-height: 112.5px; width: auto;" />
+            </a>
+            <div class="hamburger" id="mobile-menu-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Who We Are</a>
+                <a href="services.html">What We Do</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Page Header -->
+    <header class="contact-hero">
+        <div class="container contact-hero-content">
+            <h1>Contact</h1>
+            <p>For strategic enquiries and institutional discussions.</p>
+            <div class="title-accent-line center gold" style="margin-top: 2rem;"></div>
+        </div>
+    </header>
+
+    <!-- 2 & 3. Contact Information & Enquiry Form -->
+    <section class="section contact-section">
+        <div class="container contact-grid">
+
+            <!-- Left Column: Information -->
+            <div class="contact-info-block">
+                <div class="info-group">
+                    <h3 class="info-label">Registered Office</h3>
+                    <p class="info-text">
+                        Kingsteam Mining Finance Ltd<br />
+                        [Insert UK Registered Address Line 1]<br />
+                        [Insert UK Registered Address Line 2]<br />
+                        London, United Kingdom
+                    </p>
+                </div>
+
+                <div class="info-group">
+                    <h3 class="info-label">Email</h3>
+                    <p class="info-text">
+                        <a href="mailto:contact@kingsteamfinance.com" class="info-link">contact@kingsteamfinance.com</a>
+                    </p>
+                </div>
+
+                <div class="info-group">
+                    <h3 class="info-label">Business Enquiries</h3>
+                    <p class="info-text">
+                        <a href="mailto:enquiry@kingsteamfinance.com" class="info-link">enquiry@kingsteamfinance.com</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Column: Form -->
+            <div class="contact-form-block">
+                <h2 class="contact-form-title">Enquiry Form</h2>
+                <div class="title-accent-line gold" style="margin-left: 0;"></div>
+
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault();">
+                    <div class="grid-2"
+                        style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" class="form-input" required />
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="company" class="form-label">Company / Organization <span
+                                    style="text-transform:none; font-weight:300; opacity:0.7;">(optional)</span></label>
+                            <input type="text" id="company" name="company" class="form-input" />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-input" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-textarea" required></textarea>
+                    </div>
+
+                    <div class="form-submit-wrap">
+                        <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+                        <p class="expectation-text">All enquiries are reviewed and responded to in due course.</p>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. Professional Notice Section -->
+    <section class="professional-notice">
+        <div class="container">
+            <p class="notice-text">
+                Kingsteam Mining Finance Ltd engages in private equity participation and structured
+                capital arrangements within the mineral resources sector. Equity engagements are
+                undertaken on a negotiated, project-specific basis and are subject to due diligence
+                and formal agreements.
+            </p>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo logo-footer">
+                    <img src="logo.png" alt="Kingsteam Mining Finance Ltd" style="max-height: 125px; width: auto;" />
+                </a>
+                <p class="footer-contact">
+                    Registered in England &amp; Wales<br />
+                    <a href="mailto:contact@kingsteamfinance.com">contact@kingsteamfinance.com</a>
+                </p>
+            </div>
+            <div class="footer-col disclaimer-col">
+                <div class="disclaimer">
+                    <p class="disclaimer-title">LEGAL DISCLAIMER</p>
+                    <p>
+                        Kingsteam Mining Finance Ltd provides advisory and structuring
+                        services. The firm does not provide retail investment products,
+                        guarantees of return, or high yield consumer investments. All
+                        services are restricted to professional, institutional, and
+                        qualifying counterparties.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>
+                &copy;
+                <script>
+                    document.write(new Date().getFullYear());
+                </script>
+                Kingsteam Mining Finance Ltd. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        const mobileBtn = document.getElementById("mobile-menu-btn");
+        const navLinksMenu = document.getElementById("nav-links");
+        if (mobileBtn && navLinksMenu) {
+            mobileBtn.addEventListener("click", () => {
+                navLinksMenu.classList.toggle("active");
+            });
+            // Close menu when a link is clicked
+            const links = navLinksMenu.querySelectorAll("a");
+            links.forEach(link => {
+                link.addEventListener("click", () => {
+                    navLinksMenu.classList.remove("active");
+                });
+            });
+        }
+    </script>
+</body>
+
+</html>
